@@ -1,0 +1,36 @@
+/* Estilos para el header */
+.main-header {
+    background-color: #1e1e1e; /* Fondo oscuro */
+    padding: 1rem 0;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+/* Estilos para la barra de navegación */
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+}
+
+/* Estilos para cada enlace */
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    font-weight: 500;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+/* Hover efecto */
+.nav-link:hover {
+    background-color: white; /* Fondo blanco al pasar el mouse */
+    border-radius: 5px; /* Bordes redondeados */
+    color: #ff9800; /* Naranja al pasar el mouse */
+    transform: scale(1.05);
+}
+
+/* Estilo para link activo */
+.nav-link.active {
+    color: #ff9800;
+    border-bottom: 2px solid #ff9800;
+}

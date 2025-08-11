@@ -1,0 +1,25 @@
+.carousel {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    width: 90%;
+    animation: slide 9s infinite;
+}
+
+.slides img {
+    max-width: 100%; /* Que no se desborde en pantallas pequeñas */
+    height: auto;
+    box-shadow: 0 5px 30px rgba(0, 0, 0, 0.4);
+    transition: transform 0.1s ease;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); }
+    33% { transform: translateX(-100%); }
+    66% { transform: translateX(-200%); }
+    100% { transform: translateX(0); }
+}

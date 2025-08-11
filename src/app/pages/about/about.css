@@ -1,0 +1,25 @@
+.main-nosotros {
+    background: linear-gradient(to right, #ff9800, #ff5722);
+    color: white;
+    text-align: center;
+    padding: 3rem 1rem;
+    font-family: Arial, sans-serif;
+}
+
+.main-nosotros h1 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+}
+
+.main-nosotros img {
+    max-width: 100%; /* Que no se desborde en pantallas pequeñas */
+    height: auto;
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease;
+}
+
+.main-nosotros img:hover {
+    transform: scale(1.05); /* Pequeño zoom al pasar el mouse */
+}

@@ -1,0 +1,17 @@
+<h1> nuestros productos</h1>
+<img src="/img/moto3.jpg" alt="motot" srcset="">
+
+<h2>Nuestros Productos</h2>
+
+<section class="productos">
+    @for (producto of productos ; track producto.id) {
+    <article class="producto">
+        <img src="{{producto.imagen}}" alt="{{producto.nombre}}">
+        <h3>{{producto.nombre}}</h3>
+        <p>{{producto.descripcion}}</p>
+        <div class="estrellas">{{ generarEstrellas(producto.rating) }}</div>
+      <strong>${{ producto.precio  }}</strong>
+      <button class="btn-comprar">Comprar</button>
+    </article>
+    }
+</section>

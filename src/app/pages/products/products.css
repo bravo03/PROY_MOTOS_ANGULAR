@@ -1,0 +1,99 @@
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+.producto {
+    flex: 1 1 calc(25% - 20px);
+    max-width: 300px;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.producto img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.producto-content {
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.producto h3 {
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+    color: #222;
+}
+
+.producto p {
+    font-size: 0.95rem;
+    color: #555;
+    flex: 1;
+}
+
+.producto strong {
+    font-size: 1.1rem;
+    color: #007bff;
+    margin: 10px 0;
+}
+
+/* Estrellas */
+.estrellas {
+    color: #ffc107;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+/* Botón */
+.btn-comprar {
+    background: #007bff;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+    text-align: center;
+    font-weight: bold;
+}
+
+.btn-comprar:hover {
+    background: #0056b3;
+}
+
+.producto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsivo */
+@media (max-width: 1024px) {
+    .producto {
+        flex: 1 1 calc(33.333% - 20px);
+    }
+}
+
+@media (max-width: 768px) {
+    .producto {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .producto {
+        flex: 1 1 100%;
+    }
+}
